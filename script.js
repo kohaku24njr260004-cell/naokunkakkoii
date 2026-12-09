@@ -82,7 +82,7 @@ function showNextClass(messageEl, totalMinutes, dayNum) {
   if (dayNum === 1) {
     schedule = [
       [9,30,"始まりの会"],
-      [9,43,"9:43をお知らせします"]
+      [9,43,"9:43をお知らせします"],
       [9,45,"コミュニティ活動"],
       [10,45,"コミュニティ活動"],
       [11,45,"科目学習サポート"],
@@ -97,7 +97,7 @@ function showNextClass(messageEl, totalMinutes, dayNum) {
   else if (dayNum === 2) {
     schedule = [
       [9, 30, "始まりの会"],
-      [9,43,"9:43をお知らせします"]
+      [9,43,"9:43をお知らせします"],
       [9,45,"PBL"],
       [10,45,"PBL"],
       [11,45,"科目学習サポート"],
@@ -112,7 +112,7 @@ function showNextClass(messageEl, totalMinutes, dayNum) {
   else if (dayNum === 3) {
     schedule = [
       [9, 30, "始まりの会"],
-      [9,43,"9:43をお知らせします"]
+      [9,43,"9:43をお知らせします"],
       [9,45,"PBL"],
       [10,45,"PBL"],
       [11,45,"科目学習サポート / 英語初級"],
@@ -127,7 +127,7 @@ function showNextClass(messageEl, totalMinutes, dayNum) {
   else if (dayNum === 4) {
     schedule = [
       [9, 30, "始まりの会"],
-      [9,43,"9:43をお知らせします"]
+      [9,43,"9:43をお知らせします"],
       [9,45,"キャンパス授業"],
       [10,45,"キャンパス授業"],
       [11,45,"科目学習サポート"],
@@ -142,7 +142,7 @@ function showNextClass(messageEl, totalMinutes, dayNum) {
   else if (dayNum === 5) {
     schedule = [
       [9, 30, "始まりの会"],
-      [9,43,"9:43をお知らせします"]
+      [9,43,"9:43をお知らせします"],
       [9,45,"PBL"],
       [10,45,"PBL"],
       [11,45,"科目学習サポート / 英語中級"],
