@@ -203,13 +203,13 @@ body {
 
 #menu-button:hover {
     transform: scale(0.9);
-    background-color: #7F582F(80,130,255,0.18);
-    box-shadow: 0 0 18px #7F582F(80,130,255,0.2);
+    background-color: rgba(127, 88, 47, 0.18);
+    box-shadow: 0 0 18px rgba(127, 88, 47, 0.2);
 }
 
 #menu-button:hover span{
     background-color: #1E7C51 !important;
-    box-shadow: 0 0 8px #7F582F(138,180,255,0.6);
+    box-shadow: 0 0 8px rgba(127, 88, 47, 0.6);
 }
 
 #menu-button:active {
