@@ -204,7 +204,7 @@ body {
 #menu-button:hover {
     transform: scale(0.9);
     background-color: rgba(127, 88, 47, 0.18);
-    box-shadow: 0 0 18px rgba(127, 88, 47, 0.2);
+    box-shadow: 0 0 18px rgba(127, 88, 47, 0.1);
 }
 
 #menu-button:hover span{
