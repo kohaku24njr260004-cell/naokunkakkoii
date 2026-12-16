@@ -209,7 +209,7 @@ body {
 
 #menu-button:hover span{
     background-color: #1E7C51 !important;
-    box-shadow: 0 0 15px rgba(127, 88, 47, 0.6);
+    box-shadow: 0 0 30px rgba(127, 88, 47, 0.6);
 }
 
 #menu-button:active {
