@@ -208,12 +208,12 @@ body {
 }
 
 #menu-button:hover span{
-    background-color: #8ab4ff !important;
+    background-color: #E57500 !important;
     box-shadow: 0 0 8px rgba(138,180,255,0.6);
 }
 
 #menu-button:active {
-    transform: scale(0.96);
+    transform: scale(0.98);
 }
 
 @media screen and (max-width: 768px) and (min-width: 768px){
